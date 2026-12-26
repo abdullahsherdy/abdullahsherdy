@@ -3,7 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:7aa2f7&height=200&section=header&text=Abdullah%20Sherdy&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer%20%7C%20Coding%20Instructor&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Abdullah Sherdy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:7aa2f7&height=200&section=header&text=Abdullah%20Sherdy&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Abdullah Sherdy" />
 </p>
 
 <p align="center">
